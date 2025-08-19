@@ -16,7 +16,7 @@ import java.util.function.Function;
 
 @Service
 public class JwtService {
-    private static final String SECRET_KEY = "405a51e00cce83eab165953753f811cc476a0e47f9e89ece3589dcf6fe46b473";
+    private static final String SECRET_KEY = "xxxxxxxxx";
 
     public String extractUsername(String token){
         return extractClaim(token, Claims::getSubject);
